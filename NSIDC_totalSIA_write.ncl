@@ -6,7 +6,7 @@ begin
 
   tstep   = "monthly"  ;"daily"
 ;year =     ; only used for daily data
-  version = "v04r00" ; "v06r00"
+  version = "v06r00" ; "v04r00"
 
   hemi    = "S"  ;S or N
  

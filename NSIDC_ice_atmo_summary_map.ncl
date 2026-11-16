@@ -27,7 +27,7 @@ diroi = diri+isrc+"/"+"monthly_sic/";
 ;  filoi = systemfunc("ls "+diroi+"ice_conc_sh_ease2-250_*.nc")
 
 
-filoi = diroi+"sic_pss25_"+array_append_record("197811-202605_v06r00.nc",\
+filoi = diroi+"sic_pss25_"+array_append_record("197811-202610_v06r00.nc",\
  "2026"+sprinti("%0.2i",ispan(6,endat%100,1))+"_am2_icdr_v04r00.nc" ,0)
   
  oiNam = "cdr_seaice_conc_monthly" ;"ice_conc" ;
